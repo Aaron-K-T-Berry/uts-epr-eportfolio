@@ -61,7 +61,7 @@
     "@types/node": "^26.6.12",
     "@types/react-dom": "^19.3.0",
     "@types/styled-components": "^5.1.20",
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
